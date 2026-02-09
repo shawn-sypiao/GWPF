@@ -1,0 +1,1 @@
+from .wind_dataset_scada_cerra_s2_fnp import WindDatasetScadaCerraS2\n__all__ = ["WindDatasetScadaCerraS2"]
