@@ -1,12 +1,16 @@
 # Data and checkpoints
 data/
 checkpoints/
+results/
+/gwpf-*.zip
+/gwpf-*.zip.sha256
 
 # Python
 __pycache__/
 *.py[cod]
 *.egg-info/
 .eggs/
+.pytest_cache/
 .env
 .venv/
 venv/
